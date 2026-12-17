@@ -1,0 +1,98 @@
+import poseOne from '../assets/images/booth_pose_one_1797347299586.jpg';
+import poseTwo from '../assets/images/booth_pose_two_1797347301176.jpg';
+import poseThree from '../assets/images/booth_pose_three_1797347301273.jpg';
+import poseFour from '../assets/images/booth_pose_four_1797347302050.jpg';
+import { AestheticFilter } from '../types/booth';
+
+export const DEMO_PHOTOS: string[] = [poseOne, poseTwo, poseThree, poseFour];
+
+export const AESTHETIC_FILTERS: AestheticFilter[] = [
+  {
+    id: 'natural',
+    name: 'Natural Studio',
+    subtitle: 'Jernih & seimbang',
+    cssFilter: 'contrast(1.03) brightness(1.02) saturate(1.04)',
+    tintColor: 'rgba(255, 255, 255, 0)',
+    tintBlend: 'source-over',
+    tintOpacity: 0,
+    defaultGrain: 0,
+    defaultVignette: false,
+  },
+  {
+    id: 'kodak-gold',
+    name: 'Kodak Gold',
+    subtitle: 'Hangat keemasan 35mm',
+    cssFilter: 'contrast(1.08) brightness(1.04) saturate(1.18) sepia(0.18)',
+    tintColor: '#F59E0B',
+    tintBlend: 'soft-light',
+    tintOpacity: 0.16,
+    defaultGrain: 25,
+    defaultVignette: true,
+  },
+  {
+    id: 'fuji-pastel',
+    name: 'Fuji Pastel',
+    subtitle: 'Sejuk lembut ala Korea',
+    cssFilter: 'contrast(0.95) brightness(1.08) saturate(0.92) hue-rotate(-6deg)',
+    tintColor: '#99F6E4',
+    tintBlend: 'soft-light',
+    tintOpacity: 0.14,
+    defaultGrain: 15,
+    defaultVignette: false,
+  },
+  {
+    id: 'noir-400',
+    name: 'Noir 400',
+    subtitle: 'Monokrom kontras tajam',
+    cssFilter: 'grayscale(1) contrast(1.26) brightness(1.02)',
+    tintColor: '#18181B',
+    tintBlend: 'soft-light',
+    tintOpacity: 0.1,
+    defaultGrain: 35,
+    defaultVignette: true,
+  },
+  {
+    id: 'soft-peach',
+    name: 'Soft Peach',
+    subtitle: 'Rona persik romantis',
+    cssFilter: 'contrast(0.97) brightness(1.07) saturate(1.12) sepia(0.1)',
+    tintColor: '#FDA4AF',
+    tintBlend: 'soft-light',
+    tintOpacity: 0.22,
+    defaultGrain: 15,
+    defaultVignette: false,
+  },
+  {
+    id: 'flash-y2k',
+    name: 'Flash Y2K',
+    subtitle: 'Kamera saku era 2000-an',
+    cssFilter: 'contrast(1.2) brightness(1.05) saturate(1.16)',
+    tintColor: '#60A5FA',
+    tintBlend: 'color',
+    tintOpacity: 0.08,
+    defaultGrain: 20,
+    defaultVignette: true,
+  },
+  {
+    id: 'warm-sepia',
+    name: 'Monograf',
+    subtitle: 'Nuansa arsip hangat',
+    cssFilter: 'sepia(0.55) contrast(1.06) brightness(0.98) saturate(0.88)',
+    tintColor: '#92400E',
+    tintBlend: 'soft-light',
+    tintOpacity: 0.14,
+    defaultGrain: 30,
+    defaultVignette: true,
+  },
+  {
+    id: 'cinestill',
+    name: 'Cinestill 800',
+    subtitle: 'Sinematik teal-amber',
+    cssFilter: 'contrast(1.14) brightness(0.99) saturate(1.1) hue-rotate(4deg)',
+    tintColor: '#0F766E',
+    tintBlend: 'soft-light',
+    tintOpacity: 0.18,
+    defaultGrain: 25,
+    defaultVignette: true,
+  },
+];

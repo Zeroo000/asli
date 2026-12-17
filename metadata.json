@@ -1,0 +1,6 @@
+{
+  "name": "StudioKlip",
+  "description": "Website photo booth digital kekinian dengan pilihan frame kustom, pola interaktif, filter estetis, dan ekspor strip foto resolusi tinggi.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
